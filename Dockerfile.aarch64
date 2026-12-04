@@ -12,7 +12,6 @@ ENV \
   DEBIAN_FRONTEND="noninteractive" \
   HOME=/config \
   TITLE="nomacs" \
-  NO_GAMEPAD=true \
   PIXELFLUX_WAYLAND=true
 
 RUN \

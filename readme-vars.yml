@@ -110,4 +110,5 @@ init_diagram: |
   "nomacs:latest" <- Base Images
 # changelog
 changelogs:
+  - {date: "04.12.26:", desc: "Changes for Selkies 2.3.0 and built in window manager."}
   - {date: "13.10.26:", desc: "Initial release."}
